@@ -1,0 +1,19 @@
+﻿<Application x:Class="HotelApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:system="clr-namespace:System;assembly=mscorlib">
+    <Application.Resources>
+        <FontFamily x:Key="AppFont">
+            /Fonts/#JetBrainsMono
+        </FontFamily>
+        <ResourceDictionary x:Key="AppFontSizes">
+            <!-- Recursos dinámicos para configuración visual -->
+            <system:Double x:Key="FontSizeBase">13</system:Double>
+            <system:Double x:Key="FontSizeSm">11</system:Double>
+            <system:Double x:Key="FontSizeLg">18</system:Double>
+            <system:Double x:Key="FontSizeXl">22</system:Double>
+            <system:Double x:Key="CardWidth">220</system:Double>
+            <system:Double x:Key="CardHeight">200</system:Double>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
